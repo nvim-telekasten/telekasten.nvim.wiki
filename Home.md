@@ -10,29 +10,37 @@
 </div>
 
 Welcome to the Telekasten wiki! This wiki contains all the documentation
- regarding Telekasten. Most of the stuff written here can also be found directly
- within nvim by simply typing `:h Telekasten`.
+regarding Telekasten. Most of the stuff written here can also be found directly
+within nvim by simply typing `:h Telekasten`.
 
 # Contents
 
 <!-- vim-markdown-toc GFM -->
-- [Introduction]()
-  - [Features overview]()
-  - [Prerequisites]()
-  - [Installation]()
-  - [Configuration]()
-- [Usage]()
-  - [Commands]()
-  - [Lua functions]()
-  - [Notations]()
-  - [Templates]()
-  - [Telescope pickers]()
-  - [Using the calendar]()
-- [Mappings]()
-- [Hardcoded stuff]()
-- [Misc]
-  - [OS subtleties]
+- Introduction
+  - [[Features overview|Features-overview]]
+  - [[Prerequisites|Prerequisites]]
+  - [[Installation|Installation]]
+  - [[Configuration|Configuration]]
+- Usage
+  - [[Get Help|Get-help]]
+  - [[Commands|Commands]]
+  - [[Lua functions|Lua-functions]]
+  - [[Notations|Notations]]
+  - [[Templates|Templates]]
+  - [[Telescope pickers|Telescope-pickers]]
+  - [[Using the calendar|Using-the-calendar]]
+
+- Mappings
+  - [[Basic key mappings|Mappings#basic-key-mappings]]
+  - [[Telescope pickers|Mappings#telescope-pickers-key-mappings]]
+  - [[Advanced mappings|Mappings#advanced-key-mappings]]
+
+- Hardcoded stuff
+  - [[Journal and image file naming|Hardcoded#File-naming]]
+
+- Misc
+  - [[OS subtleties|Misc#os-subtleties]]
   - [Backlog](https://github.com/renerocksai/telekasten.nvim/blob/main/BACKLOG.md)
-  - [Discussions](<https://github.com/renerocksai/telekasten.nvim/discussions>
+  - [Discussions](https://github.com/renerocksai/telekasten.nvim/discussions)
 
 <!-- vim-markdown-toc -->
